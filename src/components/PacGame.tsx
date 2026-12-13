@@ -640,7 +640,6 @@ export function PacGame() {
         ) : (
           <>
             <span className="hint-kb">{t('game.hint')}</span>
-            <span className="hint-touch">{t('game.hint.touch')}</span>
           </>
         )}
       </p>
